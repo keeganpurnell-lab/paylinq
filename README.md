@@ -5,9 +5,9 @@ Static site for **Dairee**, a student-led startup from Saint Mary's University i
 Founding team: Poojan Pitolwala (Founder & CEO), Sophie Wells (COO), Keegan Purnell (CMO).
 
 ## Files
-- `index.html` — the page: hero (milk-drop-to-sprout animation), the idea, ingredients, process, product idea, team, stay in touch (Instagram + email), suppliers, FAQ
+- `index.html` — the page: hero, at-a-glance cards, Plant Guide (search + filter, 20 plants), price, our story, team, stay in touch, suppliers, FAQ
 - `styles.css` — design tokens, layout, motion (all motion is switched off for visitors who prefer reduced motion)
-- `script.js` — header, menu, scroll effects, process stepper, copy-email buttons
+- `script.js` — header, menu, scroll effects, Plant Guide search/filter, copy-email buttons
 - `404.html` — "page not found" page
 - `llms.txt` — plain-language summary of Dairee for AI assistants (ChatGPT, Claude, Perplexity)
 - `robots.txt`, `sitemap.xml` — tell search engines and AI crawlers what to read
@@ -18,6 +18,9 @@ Founding team: Poojan Pitolwala (Founder & CEO), Sophie Wells (COO), Keegan Purn
 **https://dairee.ca** — hosted on Netlify.
 
 To update: download/zip this folder (or the files `index.html`, `404.html`, `styles.css`, `script.js`, `robots.txt`, `sitemap.xml`, `assets/`) and drag it into the site's **Deploys** tab on Netlify. Or connect this GitHub repository to Netlify so every push deploys automatically.
+
+## Plant Guide data
+Each plant is an `<li class="plant">` in the `#plantList` list in `index.html`. Five entries (Blueberry, Rose, Marigold, Pothos, Monstera) are marked `<!-- CHECK -->`: confirm or replace them with the draft's values.
 
 ## Still to do
 2. **Contact:** email getdairee@gmail.com, Instagram @getdairee (already on the site). Add LinkedIn links if wanted.

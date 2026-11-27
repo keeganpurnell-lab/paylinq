@@ -96,31 +96,31 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
 }
 
-// Process orbit: tap a step to show it; gently auto-cycles until someone interacts
-const orbit = document.getElementById('orbit');
-const stepBtns = [...document.querySelectorAll('.step-btn')];
-let auto = null;
-const setStep = (i) => {
-  orbit.dataset.step = String(i);
-  stepBtns.forEach((b, j) => b.setAttribute('aria-pressed', String(i === j)));
-};
-const orbitWrap = orbit.parentElement;
-const stopAuto = () => { clearInterval(auto); auto = null; orbitWrap.classList.remove('auto'); };
-stepBtns.forEach((b, i) => b.addEventListener('click', () => { stopAuto(); setStep(i); }));
-if (!reduceMotion && 'IntersectionObserver' in window) {
-  let touched = false;
-  stepBtns.forEach((b) => b.addEventListener('click', () => { touched = true; }));
-  new IntersectionObserver(([e]) => {
-    if (e.isIntersecting && !auto && !touched) {
-      orbitWrap.classList.add('auto');
-      setStep(Number(orbit.dataset.step));
-      auto = setInterval(() => {
-        setStep((Number(orbit.dataset.step) + 1) % stepBtns.length);
-        // restart the progress bar on the newly active step
-        orbitWrap.classList.remove('auto'); void orbitWrap.offsetWidth; orbitWrap.classList.add('auto');
-      }, 3200);
-    } else if (!e.isIntersecting) stopAuto();
-  }, { threshold: 0.4 }).observe(orbit.parentElement);
+// Plant Guide: search and filter
+const plantSearch = document.getElementById('plantSearch');
+if (plantSearch) {
+  const plants = [...document.querySelectorAll('#plantList .plant')];
+  const chips = [...document.querySelectorAll('.finder-chips .chip')];
+  const count = document.getElementById('plantCount');
+  const empty = document.getElementById('plantEmpty');
+  let filter = 'all';
+  const apply = () => {
+    const q = plantSearch.value.trim().toLowerCase();
+    let shown = 0;
+    plants.forEach((li) => {
+      const ok = (filter === 'all' || li.dataset.cat === filter) && (!q || li.dataset.name.includes(q) || li.dataset.cat.includes(q));
+      li.hidden = !ok;
+      if (ok) shown += 1;
+    });
+    count.textContent = `${shown} plant${shown === 1 ? '' : 's'}`;
+    empty.hidden = shown !== 0;
+  };
+  plantSearch.addEventListener('input', apply);
+  chips.forEach((c) => c.addEventListener('click', () => {
+    filter = c.dataset.filter;
+    chips.forEach((x) => { const on = x === c; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', String(on)); });
+    apply();
+  }));
 }
 
 // Copy-email buttons
@@ -140,80 +140,6 @@ document.querySelectorAll('.copy-btn').forEach((btn) => {
     setTimeout(() => { btn.textContent = 'Copy email'; }, 2200);
   });
 });
-
-// Hero: tap the pot to add a scoop; the plant grows, then blooms
-const heroArt = document.getElementById('heroArt');
-const artCount = document.getElementById('artCount');
-let drops = 1;
-let stage = 1;
-let settleTimer;
-const settle = () => {
-  clearTimeout(settleTimer);
-  settleTimer = setTimeout(() => heroArt.classList.replace('play', 'grown'), reduceMotion ? 0 : 3800);
-};
-const setStage = (n) => {
-  stage = n;
-  heroArt.classList.toggle('s2', n >= 2);
-  heroArt.classList.toggle('s3', n >= 3);
-};
-const label = () => {
-  if (stage >= 3) return `${drops} scoops added. Good things grow again.`;
-  return `${drops} scoop${drops === 1 ? '' : 's'} added · tap for more`;
-};
-settle();
-heroArt.addEventListener('click', () => {
-  if (stage >= 3) {
-    // Start over: replay the very first drop
-    drops = 1;
-    setStage(1);
-    heroArt.classList.remove('grown', 'pour', 'play');
-    void heroArt.offsetWidth;
-    heroArt.classList.add('play');
-    artCount.textContent = 'Tap the pot to add a scoop';
-    settle();
-    return;
-  }
-  drops += 1;
-  heroArt.classList.remove('pour');
-  void heroArt.offsetWidth;
-  heroArt.classList.add('pour');
-  setTimeout(() => { setStage(stage + 1); artCount.textContent = label(); }, reduceMotion ? 0 : 720);
-});
-
-// Manifesto: light up words as the paragraph scrolls past
-const manifesto = document.querySelector('.manifesto-text');
-if (manifesto) {
-  const words = [];
-  const walk = (node) => {
-    [...node.childNodes].forEach((child) => {
-      if (child.nodeType === Node.TEXT_NODE) {
-        const frag = document.createDocumentFragment();
-        child.textContent.split(/(\s+)/).forEach((part) => {
-          if (!part) return;
-          if (/^\s+$/.test(part)) { frag.append(part); return; }
-          const w = document.createElement('span');
-          w.className = 'mw';
-          w.textContent = part;
-          words.push(w);
-          frag.append(w);
-        });
-        child.replaceWith(frag);
-      } else if (child.nodeType === Node.ELEMENT_NODE) walk(child);
-    });
-  };
-  walk(manifesto);
-  const light = () => {
-    const r = manifesto.getBoundingClientRect();
-    const vh = window.innerHeight;
-    const start = vh * 0.85, end = vh * 0.35;
-    const t = Math.min(1, Math.max(0, (start - r.top) / (start - end + r.height * 0.6)));
-    const n = reduceMotion ? words.length : Math.round(t * words.length);
-    words.forEach((w, i) => w.classList.toggle('lit', i < n));
-  };
-  window.addEventListener('scroll', () => requestAnimationFrame(light), { passive: true });
-  window.addEventListener('resize', light);
-  light();
-}
 
 // Menu: highlight the section on screen
 const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
@@ -248,12 +174,12 @@ if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').mat
   });
 }
 
-// Sticky Instagram button (phones): shows after the hero, hides at the contact section and footer
+// Sticky Plant Guide button (phones): shows after the hero, hides at the guide and footer
 const sticky = document.getElementById('stickyCta');
 if (sticky && 'IntersectionObserver' in window) {
   const watched = new Map();
   const update = () => {
-    const show = !watched.get('hero') && !watched.get('contact') && !watched.get('footer');
+    const show = !watched.get('hero') && !watched.get('guide') && !watched.get('footer');
     sticky.classList.toggle('show', show);
     sticky.setAttribute('aria-hidden', String(!show));
     sticky.tabIndex = show ? 0 : -1;
@@ -262,7 +188,7 @@ if (sticky && 'IntersectionObserver' in window) {
     entries.forEach((e) => watched.set(e.target.dataset.watch, e.isIntersecting));
     update();
   });
-  [['hero', '.hero'], ['contact', '#contact'], ['footer', '.site-footer']].forEach(([k, sel]) => {
+  [['hero', '.hero'], ['guide', '#guide'], ['footer', '.site-footer']].forEach(([k, sel]) => {
     const el = document.querySelector(sel);
     if (el) { el.dataset.watch = k; watched.set(k, k === 'hero'); io2.observe(el); }
   });

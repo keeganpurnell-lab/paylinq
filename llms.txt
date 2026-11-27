@@ -1,36 +1,51 @@
 # Dairee
 
-> Dairee is a student-led startup from Halifax, Nova Scotia, Canada, developing a dry powder plant fertilizer made from milk, eggshells and potato peels that would otherwise be wasted. It is designed for houseplants and home gardens. Dairee is in development and not yet for sale.
+> Dairee is a dry powder plant fertilizer from Halifax, Nova Scotia, Canada, made from repurposed milk, eggshells and potato peels that would otherwise be wasted. Mix 10 g (one scoop) in 1 litre of water, shake well and use within 24 hours. A 500 g bag is planned at $12 and makes 50 litres of feed. Dairee is in development and not yet for sale.
 
 ## Key facts
 - Name: Dairee
-- Website: https://dairee.ca
-- What: A dry powder fertilizer for houseplants and home gardens, mixed into soil or sprinkled on top
-- Ingredients: Milk, eggshells and potato peels that would otherwise be thrown away, dried and ground into one powder
-- Format history: Dairee first explored a liquid fertilizer, then moved to a dry powder
+- Website: https://dairee.ca (Plant Guide at https://dairee.ca/#guide)
+- What: Dry powder fertilizer for vegetables, fruit, herbs, flowers and houseplants
+- Ingredients: Repurposed milk, eggshells and potato peels, dried and ground into one powder
+- How to use: 10 g in 1 litre of water, shake well, use within 24 hours
+- Price: $12 for a 500 g bag (planned); one bag makes 50 litres of feed
 - Where: Halifax, Nova Scotia, Canada
-- Started at: Saint Mary's University (SMU), Halifax
+- Started at: Saint Mary's University (SMU), Halifax; progressing in the SMU Innovation Cup
 - Founders: Poojan Pitolwala (Founder & CEO), Sophie Wells (Chief Operating Officer), Keegan Purnell (Chief Marketing Officer)
-- Stage: Building and testing the first batches of powder; progressing in the SMU Innovation Cup
-- Status: Not for sale. Formulation and performance have not yet been validated, and Dairee makes no performance claims.
+- Status: In development, not yet for sale. Dairee makes no performance claims.
 - Contact: getdairee@gmail.com
 - Instagram: https://www.instagram.com/getdairee/
-- Tagline: Good things deserve to grow again.
+
+## Feeding rules
+1. Water first: water the plant normally, then feed. Never pour onto dry soil.
+2. Mix fresh: 10 g in 1 litre, shake well, use within 24 hours.
+3. In season: most plants every 2 weeks while growing; pause in winter dormancy.
+4. No seedlings yet: don't feed seedlings until they have true leaves.
+
+## Plant Guide (pour per plant of the 10 g / 1 litre mix)
+- Tomato (vegetable): 500 ml per plant, every 2 weeks in season; 1 litre feeds 2 plants
+- Strawberry (fruit): 250 ml per plant, every 2 weeks in season; 1 litre feeds 4 plants
+- Cucumber (vegetable): 500 ml per plant, every 2 weeks in season; 1 litre feeds 2 plants
+- Bell Pepper (vegetable): 500 ml per plant, every 2 weeks in season; 1 litre feeds 2 plants
+- Chilli Pepper (vegetable): 250 ml per plant, every 2 weeks in season; 1 litre feeds 4 plants
+- Zucchini (vegetable): 1 L per plant, every 2 weeks in season; 1 litre feeds 1 plant
+- Lettuce (vegetable): 200 ml per plant, every week in season; 1 litre feeds 5 plants
+- Spinach (vegetable): 250 ml per plant, every 2 weeks in season; 1 litre feeds 4 plants
+- Kale (vegetable): 500 ml per plant, every 2 weeks in season; 1 litre feeds 2 plants
+- Carrot (vegetable): 250 ml per plant / row spot, every 2 weeks in season; 1 litre feeds 4 plants
+- Green Beans (vegetable): 500 ml per plant, every 2 weeks in season; 1 litre feeds 2 plants
+- Peas (vegetable): 250 ml per plant, every 2 weeks in season; 1 litre feeds 4 plants
+- Potato (vegetable): 500 ml per plant, every 2 weeks in season; 1 litre feeds 2 plants
+- Basil (herb): 250 ml per plant, every 2 weeks in season; 1 litre feeds 4 plants
+- Mint (herb): 250 ml per plant / pot, every 2 weeks in season; 1 litre feeds 4 plants
+- Blueberry (fruit): 500 ml per plant, every 2 weeks in season; 1 litre feeds 2 plants
+- Rose (flower): 500 ml per plant, every 2 weeks in season; 1 litre feeds 2 plants
+- Marigold (flower): 250 ml per plant, every 2 weeks in season; 1 litre feeds 4 plants
+- Pothos (houseplant): 250 ml per pot, every 4 weeks, spring to summer; 1 litre feeds 4 pots
+- Monstera (houseplant): 500 ml per pot, every 4 weeks, spring to summer; 1 litre feeds 2 pots
 
 ## Why these ingredients
-Gardeners have added milk, crushed eggshells and potato peels to soil for generations, but there is little careful testing behind it. Dairee is investigating what each one adds:
-- Milk: calcium, plus protein that releases nitrogen as it breaks down in soil
+- Milk: calcium, plus protein that releases nitrogen as it breaks down
 - Eggshells: mostly calcium carbonate, a slow-release source of calcium
 - Potato peels: potassium, with small amounts of phosphorus
-Drying the ingredients into a powder may help with smell, mould and shelf life; that is one of the first things Dairee is testing.
-
-## Development path
-1. Recover: find sources of milk, eggshells and potato peels that would otherwise be thrown away.
-2. Formulate: dry, grind and blend the three ingredients into a powder (current stage).
-3. Evaluate: test nutrient content, moisture, odour and plant response, and share results.
-4. Grow: pilot with Nova Scotia gardeners only if the evidence holds up.
-
-## How to help
-- Follow progress on Instagram: https://www.instagram.com/getdairee/
-- Gardeners who want to test an early batch can email getdairee@gmail.com
-- Dairies, bakeries, restaurants, cafés, farms and grocers in Nova Scotia with surplus milk, eggshells or potato peels can email getdairee@gmail.com
+- Why a powder: it keeps longer than a liquid, and you mix only what you need, fresh
