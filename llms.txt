@@ -1,6 +1,6 @@
 # Dairee
 
-> Dairee is a dry powder plant fertilizer from Halifax, Nova Scotia, Canada, made from repurposed milk, eggshells and potato peels that would otherwise be wasted. Mix 10 g (one scoop) in 1 litre of water, shake well and use within 24 hours. A 500 g bag is planned at $12 and makes 50 litres of feed. Dairee is in development and not yet for sale.
+> Dairee is a dry powder plant fertilizer from Halifax, Nova Scotia, Canada, made from repurposed milk, eggshells and potato peels that would otherwise be wasted. Mix 10 g (one scoop) in 1 litre of water, shake well and use within 24 hours. A 500 g bag is planned at $11.99 and makes 50 litres of feed. Dairee is in development and not yet for sale.
 
 ## Key facts
 - Name: Dairee
@@ -8,7 +8,7 @@
 - What: Dry powder fertilizer for vegetables, fruit, herbs, flowers and houseplants
 - Ingredients: Repurposed milk, eggshells and potato peels, dried and ground into one powder
 - How to use: 10 g in 1 litre of water, shake well, use within 24 hours
-- Price: $12 for a 500 g bag (planned); one bag makes 50 litres of feed
+- Price: $11.99 for a 500 g bag (planned); one bag makes 50 litres of feed
 - Where: Halifax, Nova Scotia, Canada
 - Started at: Saint Mary's University (SMU), Halifax; progressing in the SMU Innovation Cup
 - Founders: Poojan Pitolwala (Founder & CEO), Sophie Wells (Chief Operating Officer), Keegan Purnell (Chief Marketing Officer)
