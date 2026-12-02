@@ -2,7 +2,7 @@
 
 Static site for **Dairee**, a student-led startup from Saint Mary's University in Halifax, Nova Scotia. Dairee is developing a dry powder fertilizer for houseplants and home gardens, made from milk, eggshells and potato peels that would otherwise be wasted. It is in development and not for sale, and the site makes no performance claims.
 
-Founding team: Poojan Pitolwala (Founder & CEO), Sophie Wells (COO), Keegan Purnell (CMO).
+Founding team: Poojan Pitolwala (Founder & CEO), Sophie Wells (COO & CFO), Keegan Purnell (CMO).
 
 ## Files
 - `index.html` — the page: hero, at-a-glance cards, Plant Guide (search + filter, 20 plants), price, our story, team, stay in touch, suppliers, FAQ
