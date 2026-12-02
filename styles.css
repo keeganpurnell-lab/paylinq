@@ -979,3 +979,5 @@ a, button, summary, .chip, .plant { -webkit-tap-highlight-color: rgba(127,154,10
 @media (min-width: 700px) and (max-width: 1100px) {
   .why-list li { grid-template-columns: 1fr; gap: .2rem; }
 }
+a.status-tag { text-decoration: none; min-height: 44px; transition: background .2s, border-color .2s; }
+a.status-tag:hover { background: var(--mist); border-color: var(--sage-ink); }
