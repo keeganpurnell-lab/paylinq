@@ -1,5 +1,6 @@
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isTouch = window.matchMedia('(hover: none)').matches;
 
 // Scroll effects: header state, hide-on-scroll-down, progress line, parallax
 const header = document.querySelector('.site-header');
@@ -20,7 +21,7 @@ const onScroll = () => {
   lastY = y;
   progress.style.setProperty('--p', max > 0 ? (y / max).toFixed(4) : 0);
 
-  if (!reduceMotion) {
+  if (!reduceMotion && !isTouch) {
     if (y < window.innerHeight * 1.2) heroBg.style.setProperty('--hy', `${(y * 0.28).toFixed(1)}px`);
     parallaxImgs.forEach((img) => {
       const r = img.parentElement.getBoundingClientRect();

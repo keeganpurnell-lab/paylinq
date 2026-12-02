@@ -877,3 +877,105 @@ body::after {
 /* Story */
 .story { background: var(--white); }
 .story p:not(.eyebrow) { color: var(--muted); }
+
+/* =====================================================================
+   Mobile & tablet pass
+   ===================================================================== */
+
+/* -- Touch comfort: every tap target at least 44px -- */
+.btn-small, .header-cta { min-height: 44px; }
+.to-top { min-height: 44px; }
+.price-link { min-height: 48px; }
+.supplier-email { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-grid a:not(.logo-badge) { display: flex; align-items: center; min-height: 44px; margin-bottom: 0; }
+.nav-toggle { width: 48px; height: 48px; }
+.nav-toggle span:first-child { top: 19px; } .nav-toggle span:last-child { top: 27px; }
+.nav-open .nav-toggle span:first-child, .nav-open .nav-toggle span:last-child { top: 23px; }
+a, button, summary, .chip, .plant { -webkit-tap-highlight-color: rgba(127,154,108,.18); }
+
+/* -- Small labels readable on phones -- */
+.plant-tag { font-size: .75rem; letter-spacing: .12em; }
+.facts dt { font-size: .78rem; }
+
+/* -- Touch devices: no sticky hover lifts, lighter effects for smooth scrolling -- */
+@media (hover: none) {
+  .glance-card:hover, .contact-ig:hover, .card:hover, .btn:hover { transform: none; box-shadow: none; }
+  .team-photo:hover img, .product-card:hover .product-photo img { transform: none; }
+  body::after { display: none; }                 /* film grain */
+  .hero-bg { translate: none !important; }       /* parallax */
+  .drops { display: none; }
+}
+
+/* -- Tablet portrait (700–960px): use the width instead of one long column -- */
+@media (min-width: 700px) and (max-width: 960px) {
+  .container { padding: 0 32px; }
+  .glance-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; }
+  .glance-card { padding: 1.4rem 1.3rem; }
+  .glance-big { font-size: clamp(1.45rem, 3.2vw, 1.9rem); }
+  .product-card { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .product-photo img { aspect-ratio: auto; height: 100%; min-height: 420px; }
+  .product-photo .photo-pill { top: auto; bottom: 1.2rem; }
+  .team-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: center; }
+  .story .two-col { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 2rem; }
+  .faq-grid { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 2rem; }
+  .contact-grid { gap: 1rem; }
+  .hero-v2 .hero-inner { min-height: min(88svh, 860px); }
+  .hero-v2 h1 { font-size: clamp(4rem, 11vw, 6.6rem); }
+}
+
+/* -- Phones -- */
+@media (max-width: 600px) {
+  .hero-v2 h1 { font-size: clamp(2.9rem, 14.5vw, 4.2rem); max-width: none; }
+  .hero-v2 .lead { font-size: 1.12rem; margin-top: 1.3rem; }
+  .hero-bar { margin-top: 1.8rem; gap: 1rem; }
+  .hero-spec { font-size: .78rem; letter-spacing: .12em; }
+
+  /* Plant Guide: full-width search, one swipeable row of filters, compact cards */
+  .finder { padding: .9rem; border-radius: 22px; }
+  .finder-bar { flex-direction: column; align-items: stretch; gap: .5rem; }
+  .finder-search { width: 100%; }
+  .finder-count { order: 0; align-self: flex-end; font-size: .9rem; }
+  .finder-chips {
+    flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+    margin: .8rem -.9rem 1rem; padding: 0 .9rem .2rem; scrollbar-width: none;
+  }
+  .finder-chips::-webkit-scrollbar { display: none; }
+  .chip { flex: none; scroll-snap-align: start; }
+  .plants { gap: .7rem; }
+  .plant { padding: 1.05rem 1.1rem; gap: .25rem; border-radius: 18px; }
+  .plant-pour { margin: .3rem 0 .15rem; }
+  .plant-pour strong { font-size: 1.75rem; }
+  .plant-note { margin-top: .5rem !important; padding-top: .6rem; font-size: .92rem; }
+  .rules { gap: .6rem; margin: 1.8rem 0 1.4rem; }
+  .rule { padding: 1rem 1.1rem; }
+
+  .glance-card { padding: 1.4rem 1.4rem; }
+  .glance-big { font-size: clamp(1.7rem, 8vw, 2.1rem); }
+  .price .product-body h2 { font-size: clamp(2.2rem, 10vw, 2.8rem); }
+  .price-link { max-width: none; }
+  .status-tag { font-size: .7rem; letter-spacing: .12em; }
+
+  /* Sticky bar: one line */
+  .sticky-cta { padding: .8rem 1rem; font-size: .92rem; }
+  .sticky-cta span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+}
+
+/* -- Very small phones (iPhone SE / 320–375px) -- */
+@media (max-width: 380px) {
+  .container { padding: 0 16px; }
+  .hero-v2 h1 { font-size: 2.75rem; }
+  .eyebrow { letter-spacing: .14em; }
+  .header-cta { padding: .5rem .75rem; font-size: .86rem; }
+  .sticky-cta span { display: none; }
+  .sticky-cta { justify-content: center; }
+  .contact-actions .btn { flex: 1 1 auto; }
+}
+
+/* -- Phone landscape (short screens): don't force a tall hero -- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero-v2 .hero-inner { min-height: auto; padding-top: 110px; }
+  .hero-v2 h1 { font-size: clamp(2.6rem, 8vw, 4rem); }
+}
+@media (min-width: 700px) and (max-width: 1100px) {
+  .why-list li { grid-template-columns: 1fr; gap: .2rem; }
+}
