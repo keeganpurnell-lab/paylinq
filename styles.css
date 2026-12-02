@@ -981,3 +981,14 @@ a, button, summary, .chip, .plant { -webkit-tap-highlight-color: rgba(127,154,10
 }
 a.status-tag { text-decoration: none; min-height: 44px; transition: background .2s, border-color .2s; }
 a.status-tag:hover { background: var(--mist); border-color: var(--sage-ink); }
+
+/* Founder headshots next to names and titles */
+.people li { grid-template-columns: auto minmax(0, 1fr); gap: 1.1rem; }
+.headshot { display: block; flex: none; }
+.headshot img {
+  display: block; width: 64px; height: 64px; border-radius: 50%; object-fit: cover;
+  border: 2px solid rgba(212,224,191,.45); box-shadow: 0 8px 20px -10px rgba(0,0,0,.6);
+}
+@media (max-width: 600px) { .headshot img { width: 56px; height: 56px; } }
+.js .people li .headshot img { transform: scale(.85); transition: transform .6s var(--spring); }
+.js .in .people li .headshot img { transform: none; }
