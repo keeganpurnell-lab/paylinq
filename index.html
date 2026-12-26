@@ -38,7 +38,7 @@
       "@id": "https://dairee.ca/#org",
       "name": "Dairee",
       "url": "https://dairee.ca/",
-      "logo": "https://dairee.ca/assets/apple-touch-icon.png",
+      "logo": "https://dairee.ca/assets/logo.png",
       "image": "https://dairee.ca/assets/og.jpg",
       "description": "Dairee is a student-led startup from Halifax, Nova Scotia, making a dry powder plant fertilizer from repurposed milk, eggshells and potato peels. Mix 10 g in 1 litre of water and use within 24 hours.",
       "slogan": "Good things deserve to grow again.",
@@ -213,26 +213,17 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
   <link rel="stylesheet" href="styles.css" />
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 3C22 17 11 29 11 42a21 21 0 0 0 42 0C53 29 42 17 32 3Z' fill='%2316291f'/%3E%3Cpath d='M32 52V36M32 40c-6 0-10-4-10-10 6 0 10 4 10 10Zm0-2c0-6 4-10 10-10 0 6-4 10-10 10Z' fill='%23eef0e4' stroke='%23eef0e4' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-
-  <!-- Reusable logo mark: drop + sprout -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="mark" viewBox="0 0 64 64">
-      <path d="M32 3C22 17 11 29 11 42a21 21 0 0 0 42 0C53 29 42 17 32 3Z" fill="currentColor"/>
-      <path d="M32 53V37" stroke="var(--mark-cut, #fff)" stroke-width="3" stroke-linecap="round"/>
-      <path d="M31 41c-7 0-11-4.5-11-11 7 0 11 4.5 11 11Z" fill="var(--mark-cut, #fff)"/>
-      <path d="M33 38c0-7 4.5-11 11-11 0 7-4.5 11-11 11Z" fill="var(--mark-cut, #fff)"/>
-    </symbol>
-  </svg>
 
   <!-- ========== FLOATING HEADER ========== -->
   <header class="site-header" id="top">
     <div class="header-card">
       <a href="#top" class="logo-badge" aria-label="Dairee — back to top">
-        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <picture><source srcset="assets/logo-mark.webp" type="image/webp" /><img class="logo-mark" src="assets/logo-mark.png" width="166" height="240" alt="" /></picture>
         <span>DAIREE</span>
       </a>
       <nav class="nav" id="nav" aria-label="Primary">
@@ -665,7 +656,7 @@
       <div class="footer-grid">
         <div>
           <a href="#top" class="logo-badge logo-badge-dark" aria-label="Dairee — back to top">
-            <svg aria-hidden="true"><use href="#mark"/></svg>
+            <picture><source srcset="assets/logo-mark.webp" type="image/webp" /><img class="logo-mark" src="assets/logo-mark.png" width="166" height="240" alt="" /></picture>
             <span>DAIREE</span>
           </a>
         </div>

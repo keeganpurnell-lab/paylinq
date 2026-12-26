@@ -992,3 +992,10 @@ a.status-tag:hover { background: var(--mist); border-color: var(--sage-ink); }
 @media (max-width: 600px) { .headshot img { width: 56px; height: 56px; } }
 .js .people li .headshot img { transform: scale(.85); transition: transform .6s var(--spring); }
 .js .in .people li .headshot img { transform: none; }
+
+/* New Dairee logo mark (from the brand file) inside the logo badges */
+.logo-badge picture { display: block; line-height: 0; }
+.logo-badge .logo-mark { display: block; width: auto; height: 28px; }
+.logo-badge-dark .logo-mark { height: 38px; }
+.logo-badge span { margin-top: 3px; color: #163d2a; letter-spacing: .26em; }
+@media (max-width: 600px) { .logo-badge .logo-mark { height: 23px; } }

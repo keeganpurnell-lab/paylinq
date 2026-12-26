@@ -13,6 +13,7 @@ Founding team: Poojan Pitolwala (Founder & CEO), Sophie Wells (COO & CFO), Keega
 - `robots.txt`, `sitemap.xml` — tell search engines and AI crawlers what to read
 - `vercel.json` — caching and security headers on Vercel
 - `assets/` — photos (JPG + WebP), share card `og.jpg`, home-screen icon
+  - Logo: `logo.png` (full logo, transparent), `logo-mark.png/.webp` (drop only, used in the header/footer badges), `favicon-32/192/512.png` (tab icons), `apple-touch-icon.png` (phone home screen). Source: the Innovation Cup pitch deck.
 
 ## Live site
 **https://dairee.ca** — hosted on Netlify.
